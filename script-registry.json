@@ -344,6 +344,31 @@
       ]
     },
     {
+      "key": "csv-data-quality-profiler",
+      "title": "CSV Data Quality Profiler",
+      "description": "Inspect a CSV file and produce a quick, reproducible profile of its structure and data quality. The Python implementation uses only the standard library and reads file rows sequentially.",
+      "category": "Utility",
+      "difficulty": "Beginner",
+      "features": [
+        "Detects comma, semicolon, tab, and pipe delimiters, or accepts an explicit delimiter",
+        "Reports row and column counts, missing values, distinct values, and representative samples",
+        "Infers common column types: boolean, integer, decimal, date, datetime, text, or empty",
+        "Calculates minimum, maximum, and mean for numeric columns",
+        "Detects exact duplicate rows and reports rows with missing or extra fields",
+        "Writes a readable terminal report or machine-readable JSON",
+        "Supports UTF-8 with BOM, custom encodings, standard input, and custom null markers",
+        "Uses no third-party dependencies"
+      ],
+      "featured": false,
+      "path": "scripts/utility/csv-data-quality-profiler",
+      "variants": [
+        {
+          "language": "python",
+          "path": "scripts/utility/csv-data-quality-profiler/python"
+        }
+      ]
+    },
+    {
       "key": "json-formatter",
       "title": "JSON Formatter",
       "description": "Pretty-print, minify and validate JSON from a file or standard input. Available in Python and Node.js — both are zero-dependency.",
